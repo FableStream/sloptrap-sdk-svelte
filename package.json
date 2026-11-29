@@ -1,0 +1,30 @@
+{
+  "name": "@sloptrap/svelte",
+  "version": "2.0.0",
+  "type": "module",
+  "description": "SlopTrap Svelte 5 SDK \u2014 SSR-safe SlopTrap rules panel, badges, and attribution integration",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/FableStream/sloptrap-sdk-svelte.git"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@sloptrap/sdk": "^2.0.0"
+  },
+  "peerDependencies": {
+    "svelte": ">=4.0.0 || >=5.0.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
